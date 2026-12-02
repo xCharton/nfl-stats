@@ -1,7 +1,7 @@
 {
   "team": "MIA",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:06.700934Z",
+  "fetched_at": "2026-12-02T01:36:32.233072Z",
   "games": [
     {
       "id": "401872928",
@@ -277,17 +277,28 @@
       "id": "401873089",
       "week": 12,
       "date": "2026-11-29T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "MIA",
       "away_abbr": "NYJ",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 12,
+      "away_score": 23,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "NYJ",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 230,
+        "rush_yards_allowed": 75,
+        "receiving_yards_allowed": 230,
+        "total_yards_allowed": 305,
+        "opp_comp_pct": 63.6,
+        "opp_passing_line": "14/22",
+        "interceptions": 0,
+        "third_down_eff": "3-14",
+        "possession_time": "26:44",
+        "points_allowed": 23
+      }
     },
     {
       "id": "401873103",

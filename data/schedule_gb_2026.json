@@ -1,7 +1,7 @@
 {
   "team": "GB",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:01.572704Z",
+  "fetched_at": "2026-12-02T01:36:26.226011Z",
   "games": [
     {
       "id": "401872927",
@@ -277,17 +277,28 @@
       "id": "401873079",
       "week": 12,
       "date": "2026-11-26T01:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "LAR",
       "away_abbr": "GB",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 26,
+      "away_score": 13,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "LAR",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 132,
+        "rush_yards_allowed": 241,
+        "receiving_yards_allowed": 132,
+        "total_yards_allowed": 373,
+        "opp_comp_pct": 69.6,
+        "opp_passing_line": "16/23",
+        "interceptions": 1,
+        "third_down_eff": "8-15",
+        "possession_time": "40:40",
+        "points_allowed": 26
+      }
     },
     {
       "id": "401873099",

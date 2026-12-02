@@ -1,7 +1,7 @@
 {
   "team": "PHI",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:10.285077Z",
+  "fetched_at": "2026-12-02T01:36:36.483969Z",
   "games": [
     {
       "id": "401872929",
@@ -277,17 +277,28 @@
       "id": "401873080",
       "week": 12,
       "date": "2026-11-26T21:30Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "DAL",
       "away_abbr": "PHI",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 38,
+      "away_score": 39,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "DAL",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 265,
+        "rush_yards_allowed": 151,
+        "receiving_yards_allowed": 265,
+        "total_yards_allowed": 416,
+        "opp_comp_pct": 67.9,
+        "opp_passing_line": "19/28",
+        "interceptions": 1,
+        "third_down_eff": "7-14",
+        "possession_time": "35:01",
+        "points_allowed": 38
+      }
     },
     {
       "id": "401873104",

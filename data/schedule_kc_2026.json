@@ -1,7 +1,7 @@
 {
   "team": "KC",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:04.530902Z",
+  "fetched_at": "2026-12-02T01:36:29.265209Z",
   "games": [
     {
       "id": "401872931",
@@ -277,17 +277,28 @@
       "id": "401873082",
       "week": 12,
       "date": "2026-11-27T01:20Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "BUF",
       "away_abbr": "KC",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 13,
+      "away_score": 10,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "BUF",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 64,
+        "rush_yards_allowed": 166,
+        "receiving_yards_allowed": 64,
+        "total_yards_allowed": 230,
+        "opp_comp_pct": 47.6,
+        "opp_passing_line": "10/21",
+        "interceptions": 2,
+        "third_down_eff": "9-16",
+        "possession_time": "36:55",
+        "points_allowed": 13
+      }
     },
     {
       "id": "401873096",
@@ -308,7 +319,7 @@
     {
       "id": "401873119",
       "week": 14,
-      "date": "2026-12-13T21:25Z",
+      "date": "2026-12-13T18:00Z",
       "completed": false,
       "status": "Scheduled",
       "is_home": false,

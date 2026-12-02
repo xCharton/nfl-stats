@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:01.089051Z",
+  "fetched_at": "2026-12-02T01:36:25.424001Z",
   "games": [
     {
       "id": "401872923",
@@ -277,17 +277,28 @@
       "id": "401873081",
       "week": 12,
       "date": "2026-11-26T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "DET",
       "away_abbr": "CHI",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 35,
+      "away_score": 39,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "CHI",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 312,
+        "rush_yards_allowed": 146,
+        "receiving_yards_allowed": 312,
+        "total_yards_allowed": 458,
+        "opp_comp_pct": 68.2,
+        "opp_passing_line": "30/44",
+        "interceptions": 0,
+        "third_down_eff": "7-14",
+        "possession_time": "29:27",
+        "points_allowed": 39
+      }
     },
     {
       "id": "401873098",

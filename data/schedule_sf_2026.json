@@ -1,7 +1,7 @@
 {
   "team": "SF",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:11.752055Z",
+  "fetched_at": "2026-12-02T01:36:38.550393Z",
   "games": [
     {
       "id": "401872657",
@@ -277,17 +277,28 @@
       "id": "401873091",
       "week": 12,
       "date": "2026-11-29T21:25Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "SF",
       "away_abbr": "SEA",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 20,
+      "away_score": 17,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "SEA",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 145,
+        "rush_yards_allowed": 111,
+        "receiving_yards_allowed": 145,
+        "total_yards_allowed": 256,
+        "opp_comp_pct": 67.9,
+        "opp_passing_line": "19/28",
+        "interceptions": 2,
+        "third_down_eff": "6-14",
+        "possession_time": "30:40",
+        "points_allowed": 17
+      }
     },
     {
       "id": "401873095",

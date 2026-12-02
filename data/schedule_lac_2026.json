@@ -1,7 +1,7 @@
 {
   "team": "LAC",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:05.210628Z",
+  "fetched_at": "2026-12-02T01:36:29.968139Z",
   "games": [
     {
       "id": "401872926",
@@ -277,17 +277,28 @@
       "id": "401873093",
       "week": 12,
       "date": "2026-11-29T21:05Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "LAC",
       "away_abbr": "NE",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 10,
+      "away_score": 35,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "NE",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 174,
+        "rush_yards_allowed": 152,
+        "receiving_yards_allowed": 174,
+        "total_yards_allowed": 326,
+        "opp_comp_pct": 77.3,
+        "opp_passing_line": "17/22",
+        "interceptions": 1,
+        "third_down_eff": "4-10",
+        "possession_time": "28:38",
+        "points_allowed": 35
+      }
     },
     {
       "id": "401873101",

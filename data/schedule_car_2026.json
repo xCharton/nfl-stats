@@ -1,7 +1,7 @@
 {
   "team": "CAR",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:09:57.354527Z",
+  "fetched_at": "2026-12-02T01:36:20.941694Z",
   "games": [
     {
       "id": "401872661",
@@ -277,17 +277,28 @@
       "id": "401873094",
       "week": 12,
       "date": "2026-12-01T01:15Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "TB",
       "away_abbr": "CAR",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 20,
+      "away_score": 38,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "TB",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 275,
+        "rush_yards_allowed": 164,
+        "receiving_yards_allowed": 275,
+        "total_yards_allowed": 439,
+        "opp_comp_pct": 67.4,
+        "opp_passing_line": "31/46",
+        "interceptions": 2,
+        "third_down_eff": "7-15",
+        "possession_time": "27:11",
+        "points_allowed": 20
+      }
     },
     {
       "id": "401873106",

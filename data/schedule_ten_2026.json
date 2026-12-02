@@ -1,7 +1,7 @@
 {
   "team": "TEN",
   "season": 2026,
-  "fetched_at": "2026-11-24T17:10:13.155041Z",
+  "fetched_at": "2026-12-02T01:36:39.953670Z",
   "games": [
     {
       "id": "401872924",
@@ -277,17 +277,28 @@
       "id": "401873090",
       "week": 12,
       "date": "2026-11-29T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "JAX",
       "away_abbr": "TEN",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 37,
+      "away_score": 20,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "JAX",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 252,
+        "rush_yards_allowed": 92,
+        "receiving_yards_allowed": 252,
+        "total_yards_allowed": 344,
+        "opp_comp_pct": 80.6,
+        "opp_passing_line": "25/31",
+        "interceptions": 0,
+        "third_down_eff": "2-9",
+        "possession_time": "29:23",
+        "points_allowed": 37
+      }
     },
     {
       "id": "401873102",
