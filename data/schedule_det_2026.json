@@ -1,7 +1,7 @@
 {
   "team": "DET",
   "season": 2026,
-  "fetched_at": "2026-12-02T01:36:25.424001Z",
+  "fetched_at": "2026-12-08T17:51:24.330858Z",
   "games": [
     {
       "id": "401872923",
@@ -304,17 +304,28 @@
       "id": "401873098",
       "week": 13,
       "date": "2026-12-06T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "ATL",
       "away_abbr": "DET",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 12,
+      "away_score": 20,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "ATL",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 253,
+        "rush_yards_allowed": 29,
+        "receiving_yards_allowed": 253,
+        "total_yards_allowed": 282,
+        "opp_comp_pct": 56.1,
+        "opp_passing_line": "23/41",
+        "interceptions": 2,
+        "third_down_eff": "1-12",
+        "possession_time": "27:18",
+        "points_allowed": 12
+      }
     },
     {
       "id": "401873117",

@@ -1,7 +1,7 @@
 {
   "team": "MIN",
   "season": 2026,
-  "fetched_at": "2026-12-02T01:36:32.964587Z",
+  "fetched_at": "2026-12-08T17:51:32.116716Z",
   "games": [
     {
       "id": "401872927",
@@ -304,17 +304,28 @@
       "id": "401873106",
       "week": 13,
       "date": "2026-12-06T21:25Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "MIN",
       "away_abbr": "CAR",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 30,
+      "away_score": 17,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "CAR",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 230,
+        "rush_yards_allowed": 55,
+        "receiving_yards_allowed": 230,
+        "total_yards_allowed": 285,
+        "opp_comp_pct": 60.5,
+        "opp_passing_line": "23/38",
+        "interceptions": 0,
+        "third_down_eff": "2-10",
+        "possession_time": "23:27",
+        "points_allowed": 17
+      }
     },
     {
       "id": "401873109",
