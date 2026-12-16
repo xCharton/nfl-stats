@@ -1,7 +1,7 @@
 {
   "team": "NE",
   "season": 2026,
-  "fetched_at": "2026-12-08T17:51:32.989872Z",
+  "fetched_at": "2026-12-16T02:01:01.848882Z",
   "games": [
     {
       "id": "401872656",
@@ -331,17 +331,28 @@
       "id": "401873109",
       "week": 14,
       "date": "2026-12-11T01:15Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "NE",
       "away_abbr": "MIN",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 9,
+      "away_score": 10,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "MIN",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 252,
+        "rush_yards_allowed": 71,
+        "receiving_yards_allowed": 252,
+        "total_yards_allowed": 323,
+        "opp_comp_pct": 63.2,
+        "opp_passing_line": "24/38",
+        "interceptions": 2,
+        "third_down_eff": "3-13",
+        "possession_time": "32:52",
+        "points_allowed": 10
+      }
     },
     {
       "id": "401873139",

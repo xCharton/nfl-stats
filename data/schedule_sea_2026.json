@@ -1,7 +1,7 @@
 {
   "team": "SEA",
   "season": 2026,
-  "fetched_at": "2026-12-08T17:51:37.627917Z",
+  "fetched_at": "2026-12-16T02:01:07.460674Z",
   "games": [
     {
       "id": "401872656",
@@ -331,17 +331,28 @@
       "id": "401873121",
       "week": 14,
       "date": "2026-12-13T21:25Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "SEA",
       "away_abbr": "NYG",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 38,
+      "away_score": 10,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "NYG",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 119,
+        "rush_yards_allowed": 100,
+        "receiving_yards_allowed": 119,
+        "total_yards_allowed": 219,
+        "opp_comp_pct": 54.8,
+        "opp_passing_line": "17/31",
+        "interceptions": 2,
+        "third_down_eff": "4-13",
+        "possession_time": "32:54",
+        "points_allowed": 10
+      }
     },
     {
       "id": "401873125",

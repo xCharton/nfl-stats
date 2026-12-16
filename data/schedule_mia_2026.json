@@ -1,7 +1,7 @@
 {
   "team": "MIA",
   "season": 2026,
-  "fetched_at": "2026-12-08T17:51:31.133980Z",
+  "fetched_at": "2026-12-16T02:01:00.019858Z",
   "games": [
     {
       "id": "401872928",
@@ -331,17 +331,28 @@
       "id": "401873111",
       "week": 14,
       "date": "2026-12-13T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "MIA",
       "away_abbr": "CHI",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 23,
+      "away_score": 29,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "CHI",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 210,
+        "rush_yards_allowed": 117,
+        "receiving_yards_allowed": 210,
+        "total_yards_allowed": 327,
+        "opp_comp_pct": 52.0,
+        "opp_passing_line": "13/25",
+        "interceptions": 1,
+        "third_down_eff": "4-10",
+        "possession_time": "26:26",
+        "points_allowed": 29
+      }
     },
     {
       "id": "401873133",
