@@ -1,7 +1,7 @@
 {
   "team": "WSH",
   "season": 2026,
-  "fetched_at": "2026-12-16T02:01:11.087120Z",
+  "fetched_at": "2026-12-22T13:40:59.264293Z",
   "games": [
     {
       "id": "401872929",
@@ -358,17 +358,28 @@
       "id": "401873127",
       "week": 15,
       "date": "2026-12-20T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "WSH",
       "away_abbr": "ATL",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 21,
+      "away_score": 22,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "ATL",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 297,
+        "rush_yards_allowed": 103,
+        "receiving_yards_allowed": 297,
+        "total_yards_allowed": 400,
+        "opp_comp_pct": 64.9,
+        "opp_passing_line": "24/37",
+        "interceptions": 1,
+        "third_down_eff": "8-18",
+        "possession_time": "34:13",
+        "points_allowed": 22
+      }
     },
     {
       "id": "401873147",

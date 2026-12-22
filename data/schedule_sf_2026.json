@@ -1,7 +1,7 @@
 {
   "team": "SF",
   "season": 2026,
-  "fetched_at": "2026-12-16T02:01:08.334602Z",
+  "fetched_at": "2026-12-22T13:40:56.319628Z",
   "games": [
     {
       "id": "401872657",
@@ -358,17 +358,28 @@
       "id": "401873124",
       "week": 15,
       "date": "2026-12-18T01:15Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "LAC",
       "away_abbr": "SF",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 21,
+      "away_score": 31,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "LAC",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 261,
+        "rush_yards_allowed": 58,
+        "receiving_yards_allowed": 261,
+        "total_yards_allowed": 319,
+        "opp_comp_pct": 64.4,
+        "opp_passing_line": "29/45",
+        "interceptions": 0,
+        "third_down_eff": "1-13",
+        "possession_time": "26:55",
+        "points_allowed": 21
+      }
     },
     {
       "id": "401873153",

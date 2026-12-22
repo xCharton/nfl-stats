@@ -1,7 +1,7 @@
 {
   "team": "NYJ",
   "season": 2026,
-  "fetched_at": "2026-12-16T02:01:04.441699Z",
+  "fetched_at": "2026-12-22T13:40:52.724239Z",
   "games": [
     {
       "id": "401872924",
@@ -358,17 +358,28 @@
       "id": "401873135",
       "week": 15,
       "date": "2026-12-20T21:05Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "ARI",
       "away_abbr": "NYJ",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 14,
+      "away_score": 35,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "ARI",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 286,
+        "rush_yards_allowed": 75,
+        "receiving_yards_allowed": 286,
+        "total_yards_allowed": 361,
+        "opp_comp_pct": 52.5,
+        "opp_passing_line": "21/40",
+        "interceptions": 2,
+        "third_down_eff": "4-14",
+        "possession_time": "24:09",
+        "points_allowed": 14
+      }
     },
     {
       "id": "401873151",

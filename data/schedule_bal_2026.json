@@ -1,7 +1,7 @@
 {
   "team": "BAL",
   "season": 2026,
-  "fetched_at": "2026-12-16T02:00:44.262909Z",
+  "fetched_at": "2026-12-22T13:40:31.380780Z",
   "games": [
     {
       "id": "401872659",
@@ -358,17 +358,28 @@
       "id": "401873128",
       "week": 15,
       "date": "2026-12-20T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "PIT",
       "away_abbr": "BAL",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 13,
+      "away_score": 13,
       "home_winner": false,
       "away_winner": false,
       "opponent": "PIT",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 200,
+        "rush_yards_allowed": 78,
+        "receiving_yards_allowed": 200,
+        "total_yards_allowed": 278,
+        "opp_comp_pct": 60.5,
+        "opp_passing_line": "26/43",
+        "interceptions": 0,
+        "third_down_eff": "4-18",
+        "possession_time": "38:51",
+        "points_allowed": 13
+      }
     },
     {
       "id": "401873149",
