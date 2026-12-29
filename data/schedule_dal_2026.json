@@ -1,7 +1,7 @@
 {
   "team": "DAL",
   "season": 2026,
-  "fetched_at": "2026-12-22T13:40:36.651602Z",
+  "fetched_at": "2026-12-29T14:42:54.784018Z",
   "games": [
     {
       "id": "401872930",
@@ -385,17 +385,28 @@
       "id": "401873154",
       "week": 16,
       "date": "2026-12-28T01:20Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "DAL",
       "away_abbr": "JAX",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 24,
+      "away_score": 30,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "JAX",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 123,
+        "rush_yards_allowed": 177,
+        "receiving_yards_allowed": 123,
+        "total_yards_allowed": 300,
+        "opp_comp_pct": 50.0,
+        "opp_passing_line": "12/24",
+        "interceptions": 1,
+        "third_down_eff": "3-10",
+        "possession_time": "30:34",
+        "points_allowed": 30
+      }
     },
     {
       "id": "401873165",

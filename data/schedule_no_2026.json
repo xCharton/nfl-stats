@@ -1,7 +1,7 @@
 {
   "team": "NO",
   "season": 2026,
-  "fetched_at": "2026-12-22T13:40:50.948467Z",
+  "fetched_at": "2026-12-29T14:43:08.077893Z",
   "games": [
     {
       "id": "401872923",
@@ -385,17 +385,28 @@
       "id": "401873148",
       "week": 16,
       "date": "2026-12-27T18:00Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "NO",
       "away_abbr": "ARI",
-      "home_score": 0,
-      "away_score": 0,
-      "home_winner": false,
+      "home_score": 41,
+      "away_score": 16,
+      "home_winner": true,
       "away_winner": false,
       "opponent": "ARI",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 131,
+        "rush_yards_allowed": 167,
+        "receiving_yards_allowed": 131,
+        "total_yards_allowed": 298,
+        "opp_comp_pct": 46.9,
+        "opp_passing_line": "15/32",
+        "interceptions": 3,
+        "third_down_eff": "5-14",
+        "possession_time": "29:22",
+        "points_allowed": 16
+      }
     },
     {
       "id": "401873164",

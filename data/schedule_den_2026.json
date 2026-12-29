@@ -1,7 +1,7 @@
 {
   "team": "DEN",
   "season": 2026,
-  "fetched_at": "2026-12-22T13:40:38.559916Z",
+  "fetched_at": "2026-12-29T14:42:55.731830Z",
   "games": [
     {
       "id": "401872931",
@@ -385,22 +385,33 @@
       "id": "401873142",
       "week": 16,
       "date": "2026-12-25T21:30Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": true,
       "home_abbr": "DEN",
       "away_abbr": "BUF",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 20,
+      "away_score": 24,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "BUF",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 280,
+        "rush_yards_allowed": 82,
+        "receiving_yards_allowed": 280,
+        "total_yards_allowed": 362,
+        "opp_comp_pct": 66.7,
+        "opp_passing_line": "26/39",
+        "interceptions": 0,
+        "third_down_eff": "8-13",
+        "possession_time": "30:46",
+        "points_allowed": 24
+      }
     },
     {
       "id": "401873157",
       "week": 17,
-      "date": "2027-01-03T05:00Z",
+      "date": "2027-01-04T01:20Z",
       "completed": false,
       "status": "Scheduled",
       "is_home": false,

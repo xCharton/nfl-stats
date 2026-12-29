@@ -1,7 +1,7 @@
 {
   "team": "JAX",
   "season": 2026,
-  "fetched_at": "2026-12-22T13:40:43.372539Z",
+  "fetched_at": "2026-12-29T14:43:00.406259Z",
   "games": [
     {
       "id": "401872922",
@@ -385,22 +385,33 @@
       "id": "401873154",
       "week": 16,
       "date": "2026-12-28T01:20Z",
-      "completed": false,
+      "completed": true,
       "status": "Scheduled",
       "is_home": false,
       "home_abbr": "DAL",
       "away_abbr": "JAX",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 24,
+      "away_score": 30,
       "home_winner": false,
-      "away_winner": false,
+      "away_winner": true,
       "opponent": "DAL",
-      "defensive_stats": {}
+      "defensive_stats": {
+        "pass_yards_allowed": 277,
+        "rush_yards_allowed": 78,
+        "receiving_yards_allowed": 277,
+        "total_yards_allowed": 355,
+        "opp_comp_pct": 63.4,
+        "opp_passing_line": "26/41",
+        "interceptions": 2,
+        "third_down_eff": "2-11",
+        "possession_time": "29:26",
+        "points_allowed": 24
+      }
     },
     {
       "id": "401873160",
       "week": 17,
-      "date": "2027-01-03T05:00Z",
+      "date": "2027-01-02T21:30Z",
       "completed": false,
       "status": "Scheduled",
       "is_home": true,
